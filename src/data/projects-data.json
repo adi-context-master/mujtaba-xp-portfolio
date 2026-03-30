@@ -2,97 +2,82 @@
   "categories": [
     {
       "name": {
-        "en": "Websites",
-        "fr": "Sites web"
+        "en": "IT Projects",
+        "fr": "Projets IT"
       },
       "projects": [
         {
-          "name": "Logma Production",
+          "name": "ERP & E-Commerce Launch",
           "icon": "projects/folder-logma-icon.webp",
           "title": {
-            "en": "Logma Production - Showcase website",
-            "fr": "Logma Production - Site vitrine"
+            "en": "Digital Transformation – ERP Implementation & D2C E-Commerce",
+            "fr": "Transformation Digitale – Implémentation ERP & E-Commerce D2C"
           },
           "date": {
-            "en": "2023 - 2 months",
-            "fr": "2023 - 2 mois"
+            "en": "2025 - 10 months",
+            "fr": "2025 - 10 mois"
           },
           "componentName": "LogmaContent",
           "isFocus": false,
           "isActive": false
         },
         {
-          "name": "Pangaia",
+          "name": "AI Process Automation",
           "icon": "projects/folder-pangaia-icon.webp",
           "title": {
-            "en": "Pangaia - Web Application",
-            "fr": "Pangaia - Application web"
+            "en": "LLM-Based AI Agents – Process Automation",
+            "fr": "Agents IA basés sur LLM – Automatisation de processus"
           },
           "date": {
-            "en": "2023 - Current",
-            "fr": "2023 - Actuel"
+            "en": "2024 - Ongoing",
+            "fr": "2024 - En cours"
           },
           "componentName": "PangaiaContent",
           "isFocus": false,
           "isActive": false
         },
         {
-          "name": "Clench",
+          "name": "PM Framework",
           "icon": "projects/folder-clench-icon.webp",
           "title": {
-            "en": "Clench - Web Application",
-            "fr": "Clench - Application web"
+            "en": "IT Project Management Framework – Built from Scratch",
+            "fr": "Framework de gestion de projet IT – Créé de zéro"
           },
           "date": {
-            "en": "2024 - 1 weeks",
-            "fr": "2024 - 1 semaines"
+            "en": "2024 - 12 months",
+            "fr": "2024 - 12 mois"
           },
           "componentName": "ClenchContent",
           "isFocus": false,
           "isActive": false
         },
         {
-          "name": "EMC2 (ScreenUp)",
+          "name": "SaaS Global Rollout",
           "icon": "projects/folder-emc2-icon.webp",
           "title": {
-            "en": "L'EMC2 - Wordpress website (ScreenUp)",
-            "fr": "L'EMC2 - Site Wordpress (ScreenUp)"
+            "en": "SaaS Platform Rollout – 170+ Countries",
+            "fr": "Déploiement plateforme SaaS – 170+ pays"
           },
           "date": {
-            "en": "2024 - 1 month",
-            "fr": "2024 - 1 mois"
+            "en": "2021 - 2023",
+            "fr": "2021 - 2023"
           },
           "componentName": "Emc2Content",
           "isFocus": false,
           "isActive": false
         },
         {
-          "name": "Aidella",
+          "name": "Financial SaaS Product",
           "icon": "projects/folder-aidella-icon.webp",
           "title": {
-            "en": "Les Terres d'Aidella - Blog website",
-            "fr": "Les Terres d'Aidella - Site web / Blog"
+            "en": "QBM Accounting Software – Business Analyst & Product Owner",
+            "fr": "Logiciel de comptabilité QBM – Analyste d'affaires & Product Owner"
           },
           "date": {
-            "en": "2025 - 3 weeks",
-            "fr": "2025 - 3 semaines"
+            "en": "2014 - 2016",
+            "fr": "2014 - 2016"
           },
           "componentName": "AidellaContent",
-          "isFocus": false,
-          "isActive": false
-        },
-        {
-          "name": "Portfolio Fanny",
-          "icon": "projects/folder-fanny-icon.webp",
-          "title": {
-            "en": "Fanny Séraudie - Portfolio website",
-            "fr": "Fanny Séraudie - Portfolio"
-          },
-          "date": {
-            "en": "2025 - 2 weeks",
-            "fr": "2025 - 2 semaines"
-          },
-          "componentName": "FannyContent",
           "isFocus": false,
           "isActive": false
         }
@@ -100,20 +85,20 @@
     },
     {
       "name": {
-        "en": "Servers",
-        "fr": "Serveurs"
+        "en": "Program Management",
+        "fr": "Gestion de programmes"
       },
       "projects": [
         {
-          "name": "Homeserver",
+          "name": "NED Programmes",
           "icon": "projects/homeserver-icon.webp",
           "title": {
-            "en": "Application server & NAS",
-            "fr": "Serveur d'application & stockage NAS"
+            "en": "National Endowment for Democracy – Programme Portfolio",
+            "fr": "National Endowment for Democracy – Portefeuille de programmes"
           },
           "date": {
-            "en": "2023 - Current",
-            "fr": "2023 - Actuel"
+            "en": "2016 - 2019",
+            "fr": "2016 - 2019"
           },
           "componentName": "HomeserverContent",
           "isFocus": false,

@@ -1,5 +1,6 @@
 <script setup>
 import ContentCenter from '@/layouts/ContentCenter.vue'
+import LogoText from '@/components/LogoText.vue'
 </script>
 
 <template>
@@ -10,7 +11,7 @@ import ContentCenter from '@/layouts/ContentCenter.vue'
 
     <template #center>
       <div class="md:w-4/12 w-64 ml-5 mb-10">
-        <img src="/img/logo-portfolio-black.webp" :alt="$t('alt.logoLoading')" />
+        <LogoText color="#1a1a6e" />
       </div>
     </template>
 

@@ -10,7 +10,7 @@
           <div>
             <div class="flex justify-end w-full">
               <div class="w-2/3">
-                <img src="/img/logo-portfolio-white.webp" :alt="$t('alt.logoLogin')" class="mb-3" />
+                <LogoText color="white" />
               </div>
             </div>
             <div class="w-full flex justify-end">
@@ -79,6 +79,7 @@ import { ref, computed, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import LoginForm from '@/components/Loading/LoginForm.vue'
 import ContentCenter from '@/layouts/ContentCenter.vue'
+import LogoText from '@/components/LogoText.vue'
 
 const { locale } = useI18n()
 const dropdownOpen = ref(false)
